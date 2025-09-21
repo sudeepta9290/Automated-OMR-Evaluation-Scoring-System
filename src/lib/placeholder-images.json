@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "login-bg",
+      "description": "Abstract background for login page",
+      "imageUrl": "https://picsum.photos/seed/loginbg/1920/1080",
+      "imageHint": "abstract pattern"
+    },
+    {
+      "id": "omr-sheet-1",
+      "description": "Sample OMR Sheet 1",
+      "imageUrl": "https://picsum.photos/seed/omr1/400/565",
+      "imageHint": "document paper"
+    },
+    {
+      "id": "omr-sheet-2",
+      "description": "Sample OMR Sheet 2",
+      "imageUrl": "https://picsum.photos/seed/omr2/400/565",
+      "imageHint": "document paper"
+    },
+    {
+      "id": "omr-sheet-3",
+      "description": "Sample OMR Sheet 3",
+      "imageUrl": "https://picsum.photos/seed/omr3/400/565",
+      "imageHint": "document paper"
+    },
+    {
+      "id": "omr-sheet-4",
+      "description": "Sample OMR Sheet 4",
+      "imageUrl": "https://picsum.photos/seed/omr4/400/565",
+      "imageHint": "document paper"
+    },
+    {
+      "id": "omr-sheet-5",
+      "description": "Sample OMR Sheet 5",
+      "imageUrl": "https://picsum.photos/seed/omr5/400/565",
+      "imageHint": "document paper"
+    }
+  ]
 }
